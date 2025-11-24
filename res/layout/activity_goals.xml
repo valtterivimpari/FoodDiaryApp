@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Daily goals"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:paddingBottom="8dp" />
+
+        <!-- Calories -->
+        <EditText
+            android:id="@+id/etGoalCalories"
+            android:hint="Calories (kcal)"
+            android:inputType="number"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+        <TextView
+            android:id="@+id/tvCalorieProgress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="—"
+            android:textSize="14sp"
+            android:paddingTop="4dp"
+            android:paddingBottom="8dp" />
+
+        <!-- Protein -->
+        <EditText
+            android:id="@+id/etGoalProtein"
+            android:hint="Protein (g)"
+            android:inputType="number"
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+        <TextView
+            android:id="@+id/tvProteinProgress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="—"
+            android:textSize="14sp"
+            android:paddingTop="4dp"
+            android:paddingBottom="8dp" />
+
+        <!-- Carbs -->
+        <EditText
+            android:id="@+id/etGoalCarbs"
+            android:hint="Carbs (g)"
+            android:inputType="number"
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+        <TextView
+            android:id="@+id/tvCarbProgress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="—"
+            android:textSize="14sp"
+            android:paddingTop="4dp"
+            android:paddingBottom="8dp" />
+
+        <!-- Fat -->
+        <EditText
+            android:id="@+id/etGoalFat"
+            android:hint="Fat (g)"
+            android:inputType="number"
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+        <TextView
+            android:id="@+id/tvFatProgress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="—"
+            android:textSize="14sp"
+            android:paddingTop="4dp"
+            android:paddingBottom="8dp" />
+
+        <!-- Sugar -->
+        <EditText
+            android:id="@+id/etGoalSugar"
+            android:hint="Sugar (g)"
+            android:inputType="number"
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+        <TextView
+            android:id="@+id/tvSugarProgress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="—"
+            android:textSize="14sp"
+            android:paddingTop="4dp"
+            android:paddingBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnSaveGoals"
+            android:text="Save goals"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Percentages are based on foods logged for TODAY."
+            android:textSize="12sp"
+            android:paddingTop="12dp" />
+    </LinearLayout>
+</ScrollView>

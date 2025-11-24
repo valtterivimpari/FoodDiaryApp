@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="units_array">
+        <item>g</item>
+        <item>kg</item>
+        <item>mg</item>
+        <item>lb</item>
+        <item>oz</item>
+        <item>cup</item>
+        <item>tbsp</item>
+        <item>tsp</item>
+        <item>ml</item>
+        <item>l</item>
+        <item>piece</item>
+        <item>slices</item>
+        <item>count</item>
+    </string-array>
+</resources>

@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/textTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nutrients Chart"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingBottom="16dp" />
+
+        <!-- Custom Pie Chart -->
+        <com.example.fooddiaryapp.PieChartView
+            android:id="@+id/pieChartView"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Legend rows -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingVertical="4dp">
+            <View
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:background="@drawable/circle_orange" />
+            <TextView
+                android:id="@+id/textFat"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  Fat: 0.0"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingVertical="4dp">
+            <View
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:background="@drawable/circle_blue" />
+            <TextView
+                android:id="@+id/textCarbs"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  Carbohydrates: 0.0"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingVertical="4dp">
+            <View
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:background="@drawable/circle_purple" />
+            <TextView
+                android:id="@+id/textSugar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  Sugar: 0.0"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingVertical="4dp">
+            <View
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:background="@drawable/circle_green" />
+            <TextView
+                android:id="@+id/textProt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  Protein: 0.0"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <!-- ===== Daily Goals section ===== -->
+
+        <TextView
+            android:id="@+id/textGoalsHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Daily goals"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"
+            android:paddingBottom="8dp" />
+
+        <!-- Calories -->
+        <TextView
+            android:id="@+id/textGoalCalories"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calories: 0 / 2000 kcal" />
+        <ProgressBar
+            android:id="@+id/progCalories"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:max="2000"
+            android:progress="0" />
+
+        <!-- Protein -->
+        <TextView
+            android:id="@+id/textGoalProtein"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Protein: 0 / 100 g"
+            android:layout_marginTop="8dp" />
+        <ProgressBar
+            android:id="@+id/progProtein"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:max="100"
+            android:progress="0" />
+
+        <!-- Carbs -->
+        <TextView
+            android:id="@+id/textGoalCarbs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Carbs: 0 / 250 g"
+            android:layout_marginTop="8dp" />
+        <ProgressBar
+            android:id="@+id/progCarbs"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:max="250"
+            android:progress="0" />
+
+        <!-- Fat -->
+        <TextView
+            android:id="@+id/textGoalFat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fat: 0 / 70 g"
+            android:layout_marginTop="8dp" />
+        <ProgressBar
+            android:id="@+id/progFat"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:max="70"
+            android:progress="0" />
+
+        <!-- Sugar -->
+        <TextView
+            android:id="@+id/textGoalSugar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sugar: 0 / 50 g"
+            android:layout_marginTop="8dp" />
+        <ProgressBar
+            android:id="@+id/progSugar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:max="50"
+            android:progress="0" />
+
+        <Button
+            android:id="@+id/btnEditGoals"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit daily goals"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+</ScrollView>
+
